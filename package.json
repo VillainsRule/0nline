@@ -1,0 +1,10 @@
+{
+    "name": "0nline",
+    "main": "src/main.ts",
+    "devDependencies": {
+        "@types/bun": "^1.3.9"
+    },
+    "dependencies": {
+        "discord.js-selfbot-v13": "^3.7.1"
+    }
+}

@@ -1,0 +1,10 @@
+# modules
+node_modules
+bun.lock
+
+# tokens
+tokens.txt
+status.ts
+
+# macos
+.DS_Store
